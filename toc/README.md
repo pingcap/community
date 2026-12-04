@@ -46,6 +46,11 @@ The current list of TOC members is as below.
 | Wei Yao wink@pingcap.com                    | [winkyao](https://github.com/winkyao)                   | TiDB        | TOC Member   |
 | Terry Purcell terry.purcell@pingcap.com     | [terry1purcell](https://github.com/terry1purcell)       | TiDB        | TOC Member   |
 | Mattias Jonsson mattias.jonsson@pingcap.com | [mjonss](https://github.com/mjonss)                     | TiDB        | TOC Member   |
+| Max Liu liuqi@pingcap.com                   | [ngaut](https://github.com/ngaut)                       | TiDB        | TOC Member   |
+| Dylan Cui cuiqiu@pingcap.com                  | [qiuyesuifeng](https://github.com/qiuyesuifeng)         | TiDB        | TOC Member   |
+| Ed Huang huang@pingcap.com                  | [c4pt0r](https://github.com/c4pt0r)                     | TiDB        | TOC Member   |
+
+
 
 ### Emeritus Members
 
