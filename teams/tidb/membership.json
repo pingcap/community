@@ -147,7 +147,6 @@
         "zhuo-zhi"
     ],
     "repositories": [
-        "activerecord-tidb-adapter",
         "badger",
         "check",
         "django-tidb",
