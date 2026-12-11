@@ -50,5 +50,4 @@ The current list of TiDB maintainers is as below.
 * [tidb-tools](https://github.com/pingcap/tidb-tools)
 * [sqlalchemy-tidb](https://github.com/pingcap/sqlalchemy-tidb)
 * [django-tidb](https://github.com/pingcap/django-tidb)
-* [activerecord-tidb-adapter](https://github.com/pingcap/activerecord-tidb-adapter)
 * [tidb-dev-guide](https://github.com/pingcap/tidb-dev-guide)
