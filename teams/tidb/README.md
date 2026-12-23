@@ -49,5 +49,4 @@ The current list of TiDB maintainers is as below.
 * [sysutil](https://github.com/pingcap/sysutil)
 * [tidb-tools](https://github.com/pingcap/tidb-tools)
 * [sqlalchemy-tidb](https://github.com/pingcap/sqlalchemy-tidb)
-* [django-tidb](https://github.com/pingcap/django-tidb)
 * [tidb-dev-guide](https://github.com/pingcap/tidb-dev-guide)
