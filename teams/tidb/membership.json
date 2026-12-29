@@ -150,7 +150,6 @@
     "repositories": [
         "badger",
         "check",
-        "django-tidb",
         "errcode",
         "errors",
         "failpoint",
